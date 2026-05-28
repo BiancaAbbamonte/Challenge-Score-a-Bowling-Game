@@ -1,0 +1,14 @@
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\bin\Debug\net6.0\BowlingGame.exe
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\bin\Debug\net6.0\BowlingGame.deps.json
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\bin\Debug\net6.0\BowlingGame.runtimeconfig.json
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\bin\Debug\net6.0\BowlingGame.dll
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\bin\Debug\net6.0\BowlingGame.pdb
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\obj\Debug\net6.0\BowlingGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\obj\Debug\net6.0\BowlingGame.AssemblyInfoInputs.cache
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\obj\Debug\net6.0\BowlingGame.AssemblyInfo.cs
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\obj\Debug\net6.0\BowlingGame.csproj.CoreCompileInputs.cache
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\obj\Debug\net6.0\BowlingGame.dll
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\obj\Debug\net6.0\refint\BowlingGame.dll
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\obj\Debug\net6.0\BowlingGame.pdb
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\obj\Debug\net6.0\BowlingGame.genruntimeconfig.cache
+C:\Users\bianc\OneDrive\Área de Trabalho\Challenge Bowling Game\BowlingGame\obj\Debug\net6.0\ref\BowlingGame.dll
